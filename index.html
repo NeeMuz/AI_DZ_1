@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Бегали Герман — Python-разработчик. AI-приложения, веб, Django, FastAPI.">
+  <title>Бегали Герман | Python-разработчик</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-tilt" id="bgTilt">
+      <div class="parallax-item orb-wrap-1" data-depth="55"><div class="orb orb-1"></div></div>
+      <div class="parallax-item orb-wrap-2" data-depth="80"><div class="orb orb-2"></div></div>
+      <div class="parallax-item orb-wrap-3" data-depth="45"><div class="orb orb-3"></div></div>
+      <div class="parallax-item orb-wrap-4" data-depth="100"><div class="orb orb-4"></div></div>
+      <div class="parallax-item grid-wrap" data-depth="30"><div class="grid-overlay"></div></div>
+    </div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <div class="mouse-light-wrap" aria-hidden="true">
+    <div class="mouse-light mouse-light-outer" id="mouseLightOuter"></div>
+    <div class="mouse-light mouse-light-core" id="mouseLightCore"></div>
+  </div>
+
+  <canvas class="snow-canvas" id="snowCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav-glass container" id="nav">
+      <a href="#" class="logo"><span class="logo-glass">&lt;Dev /&gt;</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#skills">Навыки</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+      <button class="menu-toggle" type="button" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge glass hero-in">
+            <span class="badge-dot"></span>
+            Python · AI · Академия
+          </div>
+          <p class="hero-greeting hero-in">Привет, я —</p>
+          <h1 class="hero-title hero-in">Бегали <span class="accent">Герман</span></h1>
+          <p class="hero-subtitle hero-in">Python-разработчик · AI · Web</p>
+          <p class="hero-desc hero-in">
+            Учусь в компьютерной академии: сейчас создаю AI-приложения на Python,
+            раньше проходил курс по веб-разработке. Уже около пяти лет изучаю программирование.
+          </p>
+          <div class="hero-actions hero-in">
+            <a href="#projects" class="btn btn-primary">Мои проекты</a>
+            <a href="#contact" class="btn btn-glass">Связаться</a>
+          </div>
+        </div>
+        <div class="hero-visual hero-in hero-in-right">
+          <div class="code-card glass code-float">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">developer.py</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">class</span> <span class="cls">Developer</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        self.name = <span class="str">"Бегали Герман"</span>
+        self.stack = [<span class="str">"Python"</span>, <span class="str">"AI"</span>, <span class="str">"Django"</span>]
+        self.passion = <span class="str">"Писать код и учиться"</span>
+
+    <span class="kw">def</span> <span class="fn">build</span>(self, idea):
+        <span class="kw">return</span> idea + <span class="str">" → продукт ✨"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Обо мне</h2>
+        <div class="about-grid">
+          <div class="about-text glass">
+            <p>
+              Я — Python-разработчик и студент компьютерной академии. Сейчас прохожу курс
+              «Создание AI-приложений с использованием Python», до этого — «Создание web-приложений на Python».
+            </p>
+            <p>
+              Этот лендинг собран с помощью AI-редактора <strong>Cursor</strong>.
+              Мне нравится превращать задачи в рабочий код — от консольных утилит до приложений с данными.
+            </p>
+          </div>
+          <ul class="about-stats">
+            <li class="glass"><span class="stat-num">5+</span><span class="stat-label">Лет в программировании</span></li>
+            <li class="glass"><span class="stat-num">500+</span><span class="stat-label">Проектов</span></li>
+            <li class="glass"><span class="stat-num">Python</span><span class="stat-label">Основной язык</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Навыки</h2>
+        <div class="cards-grid skills-grid">
+          <article class="glass card-hover">
+            <div class="card-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Основной язык: скрипты, алгоритмы, консольные приложения, работа с данными</p>
+          </article>
+          <article class="glass card-hover">
+            <div class="card-icon">🤖</div>
+            <h3>AI</h3>
+            <p>Создание AI-приложений на Python — текущий курс в академии</p>
+          </article>
+          <article class="glass card-hover">
+            <div class="card-icon">🌐</div>
+            <h3>Backend & Web</h3>
+            <p>Django, FastAPI, JavaScript, SQL Server — веб-приложения и API</p>
+          </article>
+          <article class="glass card-hover">
+            <div class="card-icon">🛠️</div>
+            <h3>Инструменты</h3>
+            <p>GitHub, Docker, React Native, VS Code, PyCharm, Visual Studio</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Проекты</h2>
+        <div class="cards-grid projects-grid">
+          <article class="glass card-hover">
+            <span class="project-tag">Data</span>
+            <h3>Система обработки данных</h3>
+            <p>Учебное приложение для обработки и анализа входных данных с базовой логикой и структурой.</p>
+            <div class="project-tech"><span>Python</span></div>
+          </article>
+          <article class="glass card-hover">
+            <span class="project-tag">CLI</span>
+            <h3>Консольный инструмент с логикой вычислений</h3>
+            <p>Программа с простыми алгоритмами и операциями в формате консольного приложения.</p>
+            <div class="project-tech"><span>Python</span></div>
+          </article>
+          <article class="glass card-hover">
+            <span class="project-tag">Edu</span>
+            <h3>Базовый модуль с функциями и структурами</h3>
+            <p>Учебный проект: набор функций, структур и простых вычислительных задач.</p>
+            <div class="project-tech"><span>Python</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Контакты</h2>
+        <p class="contact-intro">Есть вопросы или предложения — напишите, буду рад пообщаться.</p>
+        <div class="contact-links">
+          <a href="mailto:qwerty@gmail.com" class="contact-item glass">
+            <span class="contact-label">Email</span>
+            <span>qwerty@gmail.com</span>
+          </a>
+          <a href="https://github.com/NeeMuz" class="contact-item glass" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span>github.com/NeeMuz</span>
+          </a>
+          <a href="https://t.me/Artaoo" class="contact-item glass" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">Telegram</span>
+            <span>@Artaoo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <div class="container">
+      <div class="footer-glass glass">
+        <p>© 2026 Бегали Герман</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
